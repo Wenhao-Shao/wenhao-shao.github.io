@@ -1,5 +1,25 @@
 [
   {
+    "date": "Nov 2026",
+    "title": "UGA–POSTECH Collaborative Seed Grant",
+    "tag": "Grant",
+    "image": "/assets/img/news/2610_uga-oge.png",
+    "link": "https://globalengagement.uga.edu/partnerships/uga-postech-collaborative-seed-grant-program/",
+    "excerpt": "We received a UGA–POSTECH Collaborative Seed Grant to start a new research collaboration with POSTECH in Korea.",
+    "body": "<p>We received a seed grant from the <a href=\"https://globalengagement.uga.edu/partnerships/uga-postech-collaborative-seed-grant-program/\" target=\"_blank\"><u>UGA–POSTECH Collaborative Seed Grant Program</u></a>, a joint program of the UGA Office of Global Engagement and Pohang University of Science and Technology (POSTECH) that supports new research collaborations between faculty at the two universities.</p>",
+    "featured": "large"
+  },
+  {
+    "date": "Nov 2026",
+    "title": "ACS PRF Doctoral New Investigator Grant",
+    "tag": "Grant",
+    "image": "/assets/img/news/2611_acs-prf.jpg",
+    "link": "https://www.chem.uga.edu/news/stories/2026/shao-receives-acs-petroleum-research-fund-grant-design-crystals-purify-natural",
+    "excerpt": "We received an ACS Petroleum Research Fund grant to design layered perovskite crystals that purify natural gas.",
+    "body": "<p>We received a Doctoral New Investigator (DNI) grant from the American Chemical Society Petroleum Research Fund (ACS PRF) for the project <em>Designing Hydrogen-Bonded Organic Frameworks in Layered Hybrid Perovskites for Selective Natural Gas Separation</em>. The two-year, $110,000 award begins in September 2027.</p><p>Read more from the <a href=\"https://www.chem.uga.edu/news/stories/2026/shao-receives-acs-petroleum-research-fund-grant-design-crystals-purify-natural\" target=\"_blank\"><u>UGA Department of Chemistry</u></a>.</p>",
+    "featured": "large"
+  },
+  {
     "date": "Oct 2026",
     "title": "New Chemist",
     "tag": "People",
@@ -7,7 +27,7 @@
     "link": "/about/",
     "excerpt": "Hanlin Zhang joins the group as a Ph.D. student.",
     "body": "<p>We are excited to welcome Hanlin Zhang as a new Ph.D. student in the group! Hanlin earned a bachelor’s degree in chemistry through Shandong Normal University and the University of Waterloo, with previous research on the synthesis and surface engineering of noble-metal nanomaterials for electrocatalysis and biosensing. In the Shao group, Hanlin will work on molecular synthesis and crystal growth, exploring how molecular and crystal structures influence the optical properties of perovskites. Welcome, Hanlin!</p>",
-    "featured": "large"
+    "featured": ""
   },
   {
     "date": "Oct 2026",
@@ -17,7 +37,7 @@
     "link": "/about/",
     "excerpt": "Tiantian Zhang joins the group as a Ph.D. student.",
     "body": "<p>We are excited to welcome Tiantian Zhang as a new Ph.D. student in the group! Tiantian received her master’s degree from Shanghai University of Engineering Science, where she worked on transition-metal-catalyzed synthesis of small molecules. In the Shao group, she will work on molecular synthesis, crystal growth, and how molecular and crystal structures shape the optical and electronic properties of functional materials. Welcome, Tiantian!</p>",
-    "featured": "large"
+    "featured": ""
   },
   {
     "date": "Sep 2026",
@@ -31,13 +51,13 @@
   },
   {
     "date": "Sep 2026",
-    "title": "Literature Seminar",
+    "title": "Yue's Literature Seminar",
     "tag": "Talk",
     "image": "/assets/img/news/2609_Yue-lit-seminar_2.jpg",
     "link": "https://www.chem.uga.edu/events/content/2026/literature-seminar-designing-mof-nanopesticides-root-leaf",
     "excerpt": "Yue gave a literature seminar at the Department of Chemistry.",
     "body": "<p>Yue gave a literature seminar at the Department of Chemistry, <a href=\"https://www.chem.uga.edu/events/content/2026/literature-seminar-designing-mof-nanopesticides-root-leaf\" target=\"_blank\"><u>Designing MOF Nanopesticides – from Root to Leaf</u></a>. She discussed how coordination chemistry and materials design — metal–linker chemistry, framework stability, surface functionality, and stimulus-responsive release — can guide metal–organic frameworks as pesticide carriers in complex agricultural settings. Great job, Yue!</p>",
-    "featured": "large"
+    "featured": "small"
   },
   {
     "date": "Sep 2026",
@@ -137,7 +157,7 @@
     "link": "https://pubs.acs.org/doi/full/10.1021/jacs.5c14431",
     "excerpt": "HOF x 2D perovskite = room-temperature nanolaser.",
     "body": "<p>Practical room-temperature (RT) operation of nanowire lasers requires efficient gain materials. Our recent <a href=\"https://pubs.acs.org/doi/full/10.1021/jacs.5c14431\" target=\"_blank\"><u>JACS</u></a>, provided an answer through meticulous crystallization control of phase-pure quasi-2D tin-iodide perovskite nanowires. These nanowires support color-tunable NIR, RT optically pumped lasing, with thresholds as low as 75.8 μJ/cm², cavity quality factors exceeding 3000, and negligible degradation over more than one million pulses. This work opens the door to using layered perovskite nanowires as a promising platform for nanoscale electronics and miniaturized photonic devices. Thanks to all the collaborators!</p><p>Read More: <a href=\"/research/project#perovskite-nanolasers\" target=\"_blank\"><u>Miniaturized Layered Perovskite Lasers</u></a>.</p>",
-    "featured": "small"
+    "featured": ""
   },
   {
     "date": "Dec 2025",

@@ -64,6 +64,14 @@
     "email": "owen.sexton@uga.edu"
   },
   {
+    "slug": "allan-gramajo",
+    "name": "Allan Gramajo",
+    "title": "Undergrad Student, Electrical and Electronics Engineering",
+    "photo": "/assets/img/people/allan-gramajo.png",
+    "section": "member",
+    "bio": "<p>Allan is an undergraduate student in Electrical and Electronics Engineering at the University of Georgia. He is interested in electronics, photonics, and emerging technologies that combine hardware and optical systems. Allan joined us in Fall 2026.</p><p>In his free time, he enjoys exploring the outdoors, gaming, wrestling, and soccer.</p>"
+  },
+  {
     "slug": "sailike-amanzhuoli",
     "name": "Amanzhuoli Sailike (Aman)",
     "title": "Visiting Undergrad Researcher, Nanjing University",
