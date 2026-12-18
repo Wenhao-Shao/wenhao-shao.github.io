@@ -1,69 +1,13 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <title>Welcome!</title>
-    <style>
-      body {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        min-height: 100vh;
-        background: #000000;
-        margin: 0;
-      }
-      .splash-gif {
-        max-width: 90%;
-        max-height: 90%;
-      }
-      
-      .redirect-msg {
-        color: #fff;
-        margin-top: 1rem;
-        font-family: sans-serif;
-        font-size: 1.2rem;
-      }
-    </style>
-    <script>
-      // GIF is 2.4s total, start fade transition at 2s
-      const gifDuration = 2400; // milliseconds (total GIF duration)
-      const fadeStartTime = 2000; // milliseconds (when to start fade)
-      
-      window.onload = function() {
-        // Preload the next page by creating a hidden iframe
-        const preloadFrame = document.createElement('iframe');
-        preloadFrame.src = "/home/";
-        preloadFrame.style.display = 'none';
-        preloadFrame.style.position = 'absolute';
-        preloadFrame.style.top = '-9999px';
-        document.body.appendChild(preloadFrame);
-        
-        // Also preload using link prefetch for better compatibility
-        const link = document.createElement('link');
-        link.rel = 'prefetch';
-        link.href = "/home/";
-        document.head.appendChild(link);
-        
-        // Start fade transition at 2s to let GIF finish playing
-        setTimeout(function() {
-          document.body.style.transition = 'opacity 0.4s ease-out';
-          document.body.style.opacity = '0';
-          
-          // Navigate after fade completes (400ms later, at 2.4s total)
-          setTimeout(function() {
-            window.location.replace("/home/");
-          }, 400);
-        }, fadeStartTime);
-      };
-    </script>
-    <noscript>
-      <meta http-equiv="refresh" content="3; url=/home/">
-    </noscript>
-  </head>
-  <body>
-    <img class="splash-gif" src="./opening.gif" alt="W. Shao Laboratory, 2026" />
-    <div class="redirect-msg">W. Shao Laboratory ©2026</div>
-    <div class="redirect-msg">where Chemistry meets Light</div>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>W. Shao Laboratory</title>
+  <meta http-equiv="refresh" content="0; url=/home/">
+  <link rel="canonical" href="/home/">
+  <script>window.location.replace('/home/');</script>
+</head>
+<body>
+  <p><a href="/home/">W. Shao Laboratory</a></p>
+</body>
 </html>

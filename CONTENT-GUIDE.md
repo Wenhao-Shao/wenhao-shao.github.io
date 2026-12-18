@@ -392,7 +392,7 @@ Check that:
 - The file was actually uploaded to the right folder.
 
 **I want to change the menu order, page layout, colors, or fonts.**
-That goes beyond this guide — those live in the design files (`assets/css/style.css` and the page templates). Ask a developer for help with those changes.
+That goes beyond this guide — those live in the design files (`assets/css/style.css`, `assets/css/effects.css` and the page templates). Ask a developer for help with those changes.
 
 ---
 
